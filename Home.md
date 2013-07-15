@@ -1,1 +1,0 @@
-For PyCASP manual see [wiki](https://github.com/egonina/pycasp/wiki/PyCASP-Framework)
