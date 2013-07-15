@@ -2,5 +2,5 @@ PyCASP aims to provide a single software environment for productive, efficient, 
 
 DISCLAIMER: This is research code, use at your own risk! 
 
-CONTACT: egonina (at) eecs (dot) berkeley (dot) edu for questions etc.
+CONTACT: `egonina (at) eecs (dot) berkeley (dot) edu` for questions etc.
 
