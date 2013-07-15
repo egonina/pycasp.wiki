@@ -1,6 +1,6 @@
 Here we describe how to use the GMM specializer in your Python code and give examples. Please refer to our [HotPar'11](http://www.eecs.berkeley.edu/~egonina/docs/gmm-hotpar2011.pdf) and [ASRU'11](http://www.eecs.berkeley.edu/~egonina/docs/gonina_asru2011.pdf) papers for details on the specializer and the speaker diarization example respectively. Our specializer uses [numpy](http://numpy.scipy.org/) to store and manipulate arrays. Note that this code is still under development.  
 
-The GMM specializer comes with the PyCASP framework, see [PyCASP Manual](https://github.com/egonina/pycasp/wiki/PyCASP-Manual)
+The GMM specializer comes with the PyCASP framework, see [PyCASP Manual](https://github.com/egonina/pycasp/wiki)
 
 ## Importing the specializer
 After installing PyCASP, you need to import it in your Python script like so:
