@@ -28,4 +28,23 @@ Once you think the python dependencies, compilers, environment variables and con
 
 Then take a look at the sample applications provided in `examples/` and read on.
 
-## Importing the specializers
+## Specializers
+
+PyCASP comes with the following specializers:
+
+1. GMM Training and Classification (on GPUs and Intel CPUs)
+2. SVM Training and Classification (on GPUs)
+
+PyCASP also contains several composition optimizations as well as a MapReduce module to enable running jobs on a cluster of machines. (to be continued...)
+
+## Importing PyCASP specializers
+
+When you install PyCASP, all of PyCASP's specializers are installed in the python package directory as well as an internal package containing PyCASP's composition logic. 
+
+To import a particular specializer, in your python code use:
+
+`from gmm_specializer.gmm import *`
+and
+`from svm_specializer.svm import *`
+
+
