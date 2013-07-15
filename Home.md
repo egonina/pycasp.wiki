@@ -1,3 +1,5 @@
+### PyCASP Manual
+
 PyCASP aims to provide a single software environment for productive, efficient, portable and scalable application development. PyCASP is a collection of specializers (mini-compilers) that automatically map computations onto parallel processors (NVIDIA GPUs, Intel multicore CPUS and clusters). PyCASP targets audio content analysis applications (speech and music processing for example) however, the specializers can be used for other applications (at your own risk, of course). PyCASP's specializers are built on top of the ASP framework (`https://github.com/shoaibkamil/asp`).
 
 AUTHORS: Katya Gonina, Henry Cook, Shoaib Kamil 
