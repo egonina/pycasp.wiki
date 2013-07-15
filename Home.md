@@ -1,1 +1,1 @@
-Welcome to the pycasp wiki!
+For PyCASP manual see [wiki](https://github.com/egonina/pycasp/wiki/PyCASP-Framework)
