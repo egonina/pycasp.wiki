@@ -1,0 +1,1 @@
+This page (will) contains the description of the SVM specializer in the PyCASP framework. 
