@@ -35,7 +35,7 @@ Then take a look at the sample applications provided in `examples/` and read on.
 PyCASP comes with the following specializers:
 
 1. [GMM Training and Classification](https://github.com/egonina/pycasp/wiki/GMM-Specializer) (on GPUs and Intel CPUs)
-2. [SVM Training and Classification]() (on GPUs)
+2. [SVM Training and Classification](https://github.com/egonina/pycasp/wiki/SVM-Specializer) (on GPUs)
 
 PyCASP also contains several composition optimizations as well as a MapReduce module to enable running jobs on a cluster of machines. (to be continued...)
 
