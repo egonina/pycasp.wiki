@@ -47,4 +47,4 @@ To import a particular specializer, in your python code use:
 and
 `from svm_specializer.svm import *`
 
-
+For usage description of each specializer see the corresponding wiki pages.
