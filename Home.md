@@ -29,7 +29,7 @@ Finally, all specializers built on ASP have a configuration file that contains s
 
 Once you think the python dependencies, compilers, environment variables and config file are set up correctly, try 
 
-`$> ./run_tests.sh`
+`$> ./run_all_tests.sh`
 
 Then take a look at the sample applications provided in `examples/` and read on.
 
