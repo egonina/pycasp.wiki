@@ -4,7 +4,9 @@ PyCASP aims to provide a single software environment for productive, efficient, 
 
 AUTHORS: Katya Gonina, Henry Cook, Shoaib Kamil 
 
-DISCLAIMER: This is research code and is a work in progress, use at your own risk! We have documented known issues/special cases that may be helpful [here](https://github.com/egonina/pycasp/wiki/Issues-..-Special-Cases-..-Things-to-Note).
+DISCLAIMER: This is research code and is a work in progress, use at your own risk! 
+
+We have documented known [Issues and Things to Note](https://github.com/egonina/pycasp/wiki/Issues-..-Special-Cases-..-Things-to-Note) that may be helpful if you encounter strange behavior/bugs.
 
 CONTACT: `egonina (at) eecs (dot) berkeley (dot) edu` for questions etc.
 
