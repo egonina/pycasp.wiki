@@ -30,3 +30,5 @@ The device that the rest of the code run will be device 1 (from SVM setting). If
 The device will be set to 0 (from the GMM setting). This is due to the fact that cuda_set_device_id() gets called at the import of the specializers, and there is one CUDA configuration underlying the specializers, i.e. only one device ID can be set active at an execution of a CUDA program.
 
 We recommend always using one device ID to run both specializers to avoid confusion.
+
+**NOTE** that you can use the Cilk backend for the GMM specializer and CUDA backend for the SVM specializer in the same application. Use the .asp_config.yml to set the appropriate backends and you should be good to go.
