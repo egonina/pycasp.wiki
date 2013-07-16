@@ -2,7 +2,7 @@ Since this is research code and is currently being developed and improved, we li
 
 ### Using multiple CUDA devices
 
-If you are using the CUDA backend, you can set the CUDA device ID in the .asp_config.yml file. Currently, the setup is such that Asp sets the cuda_device_id to the id specified in the specializer that is **last imported** in the python script. For example, if your `.asp_config.yml` file looks like this (note the two different device IDs specified):
+If you are using the CUDA backend and you have multiple GPUs, you can set the CUDA device ID to run the code on by modifying the .asp_config.yml file. Currently, the setup is such that Asp sets the cuda_device_id to the id specified in the specializer that is **last imported** in the python script. For example, if your `.asp_config.yml` file looks like this (note the two different device IDs specified):
 
           GMM:
             autotune: False
@@ -28,3 +28,5 @@ The device that the rest of the code run will be device 1 (from SVM setting). If
 `from gmm_specializer.gmm import *`
 
 The device will be set to 0 (from the GMM setting). This is due to the fact that cuda_set_device_id() gets called at the import of the specializers, and there is one CUDA configuration underlying the specializers, i.e. only one device ID can be set active at an execution of a CUDA program.
+
+We recommend always using one device ID to run both specializers to avoid confusion.
