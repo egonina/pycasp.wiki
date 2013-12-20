@@ -40,7 +40,14 @@ PyCASP comes with the following specializers:
 1. [GMM Training and Classification](https://github.com/egonina/pycasp/wiki/GMM-Specializer) (on GPUs and Intel CPUs)
 2. [SVM Training and Classification](https://github.com/egonina/pycasp/wiki/SVM-Specializer) (on GPUs)
 
-As well as an example use of MapReduce (Hadoop via [mrjob](http://pythonhosted.org/mrjob/)), see documentation [here.](https://github.com/egonina/pycasp/wiki/Running-MapReduce-Jobs)
+## Examples
+
+PyCASP comes with the following examples:
+
+1. [Speaker Verification](https://github.com/egonina/pycasp/tree/master/examples/speaker_id) (GMM-SVM system)
+2. [Speaker Diarization](https://github.com/egonina/pycasp/tree/master/examples/diarizer) (Agglomerative clustering of GMMs)
+3. [Music Recommendation](https://github.com/egonina/pycasp/tree/master/examples/music_recommendation) (Based on UBM adaptation)
+4. [Video event detection using MapReduce](https://github.com/egonina/pycasp/tree/master/mapreduce). This is an example using MapReduce (Hadoop via [mrjob](http://pythonhosted.org/mrjob/)), see documentation [here.](https://github.com/egonina/pycasp/wiki/Running-MapReduce-Jobs).
 
 ## Importing PyCASP specializers
 
