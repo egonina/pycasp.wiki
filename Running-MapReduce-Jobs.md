@@ -12,5 +12,7 @@ See the [video event detection app example](https://github.com/egonina/pycasp/tr
 
 2. We create a `main()` function to setup the mrjob parameters and call the mapper function. See [code example](https://github.com/egonina/pycasp/blob/master/mapreduce/cluster_main.py).
 
+That's it! Once the environment is setup, you should be able to run the main function on the cluster. Each node will the execute the `mapper()` function, in our case the `diarize()` function in cluster.py.
+
 In our video event detection system, we need to create a config file for each diarizer job, [here is the code](https://github.com/egonina/pycasp/blob/master/mapreduce/aladdin_config_gen.py) for that pre-processing step.  
 
