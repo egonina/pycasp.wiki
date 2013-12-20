@@ -10,7 +10,7 @@ We have documented known [Issues and Things to Note](https://github.com/egonina/
 
 CONTACT: `egonina (at) eecs (dot) berkeley (dot) edu` for questions etc.
 
-
+For details, see E. Gonina's [PhD thesis](http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-216.html). 
 ## Installing the framework
 
 Simply check the code out of the repo, and in the base directory run
@@ -44,10 +44,10 @@ PyCASP comes with the following specializers:
 
 PyCASP comes with the following examples:
 
-1. [Speaker Verification](https://github.com/egonina/pycasp/tree/master/examples/speaker_id) (GMM-SVM system)
+1. [Speaker Verification](https://github.com/egonina/pycasp/tree/master/examples/speaker_id) (GMM-SVM system). For details please refer to E. Gonina's [PhD thesis](http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-216.html).
 2. [Speaker Diarization](https://github.com/egonina/pycasp/tree/master/examples/diarizer) (Agglomerative clustering of GMMs). See documentation [here](https://github.com/egonina/pycasp/wiki/Speaker-Diarization-Example).
-3. [Music Recommendation](https://github.com/egonina/pycasp/tree/master/examples/music_recommendation) (Based on UBM adaptation)
-4. [Video event detection using MapReduce](https://github.com/egonina/pycasp/tree/master/mapreduce). This is an example using MapReduce (Hadoop via [mrjob](http://pythonhosted.org/mrjob/)), see documentation [here.](https://github.com/egonina/pycasp/wiki/Running-MapReduce-Jobs).
+3. [Music Recommendation](https://github.com/egonina/pycasp/tree/master/examples/music_recommendation) (Based on UBM adaptation). For details please refer to [TOMCCAP paper](http://www.eecs.berkeley.edu/~egonina/docs/pycasp_tomccap.pdf) and [demo slides](http://parlab.eecs.berkeley.edu/sites/all/parlab/files/Music%20Recommendation%20&%20Exploration%20Demo.pdf).
+4. [Video event detection using MapReduce](https://github.com/egonina/pycasp/tree/master/mapreduce). This is an example using MapReduce (Hadoop via [mrjob](http://pythonhosted.org/mrjob/)), see documentation [here](https://github.com/egonina/pycasp/wiki/Running-MapReduce-Jobs).
 
 ## Importing PyCASP specializers
 
