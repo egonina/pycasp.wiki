@@ -67,9 +67,8 @@ This is a simple example that takes a training dataset `training_data`, trains a
           testing_data = np.array(get_testing_data()) # testing_data.shape = (N2, D)
           testing_labels = np.array(get_testing_labels()) # testing_labels.shape = (N2)
 
-
-
           svm = SVM()
           svm.train(training_data, training_labels, "linear")
           class = svm.classify(testing_data, testing_labels)
-         
+       
+For more examples see the [svm test suite](https://github.com/egonina/pycasp/blob/master/tests/svm_test.py) and [speaker verification example](https://github.com/egonina/pycasp/tree/master/examples/speaker_id). Example of sample data is [here](https://github.com/egonina/pycasp/tree/master/tests/svm_sample_data). 
