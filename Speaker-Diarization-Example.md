@@ -1,7 +1,7 @@
 ### Speaker Diarization
-We have implemented a speaker diarization application using the GMM specializer. The task of the application is to determine "who spoke when?" in an audio recording. The algoritm is based on agglomerative hierarchical clustering of GMMs using the Bayesian Information Criterion (BIC) to segment the audio feature files into speaker-homogeneous regions. Here we briefly describe the imlementation in Python using the GMM specializer. For more details on the applications, please see our [ASRU'11 paper](http://www.eecs.berkeley.edu/~egonina/docs/gonina_asru2011.pdf). 
+This is an overview of the speaker diarization application that uses the GMM specializer of [PyCASP](https://github.com/egonina/pycasp/wiki). The task of the application is to determine "who spoke when?" in an audio recording. The algorithm is based on agglomerative hierarchical clustering of GMMs using the Bayesian Information Criterion (BIC) to segment the audio feature files into speaker-homogeneous regions. Here we briefly describe the implementation in Python using the GMM specializer. For more details on the applications, please see our [ASRU'11 paper](http://www.eecs.berkeley.edu/~egonina/docs/gonina_asru2011.pdf). 
 
-The script for diarization is in `examples/cluster.py`. After reading the config file (see below) The `__main__` function creates a `Diarizer` object, which then creates an initial list of GMMs used for clustering. It then calls the `cluster()` to perform the main clustering computation. The algorithm is outlined as follows:
+The script for diarization is in `examples/diarizer/cluster.py`. After reading the config file (see below) The `__main__` function creates a `Diarizer` object, which then creates an initial list of GMMs used for clustering. It then calls the `cluster()` to perform the main clustering computation. The algorithm is outlined as follows:
 
 1. Initialization: Train a set of GMMs, one per initial segment, using the expectation-maximization(EM) algorithm. 
 2. Re-segmentation: Re-segment the audio track using majority vote over the GMMs’ likelihoods for 2.5s duration. 
@@ -12,11 +12,11 @@ The script has the ability to choose between using the KL-divergence-based appro
 
 Finally, the script outputs two types of files, the segmentation result (in the NIST RTTM format) and the final parameters of the trained GMMs. 
 
-To call the script use regular python script execution call: `python examples/cluster.py`. 
+To call the script use regular python script execution call: `python examples/diarizer/cluster.py`. 
 
 **Using the diarization config file**
 
-The script takes in a config file to assist in setting all the parameters for diarization. The default script name that the script takes is `diarizer.cfg`. You can also pass it your own config file by using the `-c` option: `python examples/cluster.py -c my_config.cfg`. We are using the Python [ConfigParser library](http://docs.python.org/library/configparser.html), so the script requires the parameters in the config file to go under the `[Diarizer]` section tag. To display the config file settings, you can use the `--help` option when running the script: `python examples/cluster.py --help`.
+The script takes in a config file to assist in setting all the parameters for diarization. The default script name that the script takes is `diarizer.cfg`. You can also pass it your own config file by using the `-c` option: `python examples/diarizer/cluster.py -c my_config.cfg`. We are using the Python [ConfigParser library](http://docs.python.org/library/configparser.html), so the script requires the parameters in the config file to go under the `[Diarizer]` section tag. To display the config file settings, you can use the `--help` option when running the script: `python examples/diarizer/cluster.py --help`.
 
 Here's an example `diarizer.cfg` file on a sample [AMI](http://corpus.amiproject.org/) meeting:
 
