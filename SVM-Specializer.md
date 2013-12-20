@@ -29,8 +29,13 @@ where the parameters are:
 * `input_data` = input data
 * `labels` = input data labels
 * `kernel_type1 = can be `linear`, `gaussian`, `polynomial` or `sigmoid`
-* `paramA`, `paramB`, `paramC` = kernel function parameters
-* `heuristicMethod` = one of the heuristic methods (see the [Catanzaro paper]((http://dl.acm.org/citation.cfm?id=1390170)).
+* `paramA` = parameter a for polynomial and sigmoid kernels (default = 1/nPoints) or gamma for gaussian kernel (default = 1/nPoints), where nPoints = number of training points
+* `paramB` = parameter r for polynomial and sigmoid kernels (default = 1)
+* `paramC` = parameter d for polynomial kernel (default = 3)
+* `heuristicMethod` = one of the heuristic methods (see the [Catanzaro paper]((http://dl.acm.org/citation.cfm?id=1390170)) (first, second or adaptive). Adaptive by default.
+* `tolerance` = termination criterion tolerance (default = 0.001)
+* `cost` = SVM training cost C (default = 10)
+* `epsilon` = support vector threshold (default = 1e-5)
 
 
 ## Classification using a trained SVM 
