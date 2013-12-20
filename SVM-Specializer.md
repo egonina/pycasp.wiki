@@ -37,13 +37,23 @@ where the parameters are:
 * `cost` = SVM training cost C (default = 10)
 * `epsilon` = support vector threshold (default = 1e-5)
 
+The training function trains the SVM on the input data using the specified parameters and stores the support vector in the SVM object. 
+
+Input data is an N by D numpy array of input points (N points of D dimensions). Labels are an N-dimensional numpy array of integers (-1 or 1). Input data and labels can be parsed from data stored in [LIBSVM](http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/) format using the `read_data()` function in the [following test example](https://github.com/egonina/pycasp/blob/master/tests/svm_test.py). 
+
+For more detail of the algorithm and implementation see Catanzaro paper and [software](http://www.catanzaro.name/?Software). 
 
 ## Classification using a trained SVM 
-To compute the log-likelihood of the trained GMM on a new set of observations use the `score()` function:
+To classify new examples using a trained SVM, use the classify function:
 
-`log_lklds = gmm.score(data)` 
+`class = svm.classify(input_data, labels)`
 
-Where `data` is an N by D numpy array. The function returns a numpy array of N log-likelihoods, one for each observation vector. To get cummulative statistics about the data, you can use numpy.average() or numpy.sum().
+where
+
+* `input_data` = input data
+* `labels` = ground truth labels, the classify call with compute the accuracy based on these labels 
+
+The classification call classifies the input data and returns the most-likely class and computes accuracy if the ground truth labels are passed to it. 
 
 ## Accessing the SVM parameters
 You can access the GMM mean, covariance and weight parameters like so:
