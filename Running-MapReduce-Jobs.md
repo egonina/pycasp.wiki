@@ -1,4 +1,4 @@
-The example of video event detection shows how we can use MapReduce (using [mrjob](http://pythonhosted.org/mrjob/) to run Hadoop jobs) on a cluster of nodes.
+The example of video event detection shows how we can use MapReduce (using [mrjob](http://pythonhosted.org/mrjob/) to run Hadoop jobs) on a cluster of nodes. This work was done in collaboration with [Penporn Koanantakool](http://kaewgb.com/) from UC Berkeley. 
 
 ## Installation
 1. Install [Hadoop](http://hadoop.apache.org/) on your cluster.
