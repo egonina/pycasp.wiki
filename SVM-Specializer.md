@@ -37,7 +37,7 @@ where the parameters are:
 * `cost` = SVM training cost C (default = 10)
 * `epsilon` = support vector threshold (default = 1e-5)
 
-The training function trains the SVM on the input data using the specified parameters and stores the support vector in the SVM object. 
+The training function trains the SVM on the input data using the specified parameters and stores the support vector in the SVM object. Support vectors can be accessed using the `svm.support_vectors()` call.
 
 Input data is an N by D numpy array of input points (N points of D dimensions). Labels are an N-dimensional numpy array of integers (-1 or 1). Input data and labels can be parsed from data stored in [LIBSVM](http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/) format using the `read_data()` function in the [following test example](https://github.com/egonina/pycasp/blob/master/tests/svm_test.py). 
 
@@ -55,33 +55,21 @@ where
 
 The classification call classifies the input data and returns the most-likely class and computes accuracy if the ground truth labels are passed to it. 
 
-## Accessing the SVM parameters
-You can access the GMM mean, covariance and weight parameters like so:
+## Example: Simple Training and Classification
+This is a simple example that takes a training dataset `training_data`, trains a linear SVM and classifies a test set. 
 
-`means = gmm.components.means`
-
-`covariance = gmm.components.covars`
-
-`weights = gmm.components.weights`
-
-`means` is an M by D array (number of components by number of dimensions), `covariance` is an M by D by D array (number of components by number of dimensions by number of dimensions) and `weights` is an array of size M (number of components).  
-
-## Example: Simple Training and Evaluation
-This is a simple example that takes a training dataset `training_data`, creates a 32-component GMM and trains it on the data, and then computes the average log_likelihood of a testing dataset:
-
-          from gmm_specializer.gmm import *
+          from svm_specializer.svm import *
           import numpy as np
 
-          training_data = np.array(get_training_data()) # training_data.shape = (N1, D)
+          training_data = np.array(get_training_data()) # training_data.shape = (N, D)
+          training_labels = np.array(get_testing_labels()) # testing_labels.shape = (N)
+
           testing_data = np.array(get_testing_data()) # testing_data.shape = (N2, D)
+          testing_labels = np.array(get_testing_labels()) # testing_labels.shape = (N2)
 
-          M = 32
-          D = training_data.shape[1] # get the D dimension from the data
 
-          gmm = GMM(M, D, cvtype=1) # create new GMM object
 
-          gmm.train(training_data, max_em_iters=5) # train the GMM on the training data
-
-          log_lklds = gmm.score(testing_data) # compute the log likelihoods of the testing data obsevations
-
-          print "Average log likelihood for testing data = ", np.average(log_lklds) 
+          svm = SVM()
+          svm.train(training_data, training_labels, "linear")
+          class = svm.classify(testing_data, testing_labels)
+         
