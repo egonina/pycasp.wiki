@@ -45,7 +45,7 @@ PyCASP comes with the following specializers:
 PyCASP comes with the following examples:
 
 1. [Speaker Verification](https://github.com/egonina/pycasp/tree/master/examples/speaker_id) (GMM-SVM system)
-2. [Speaker Diarization](https://github.com/egonina/pycasp/tree/master/examples/diarizer) (Agglomerative clustering of GMMs)
+2. [Speaker Diarization](https://github.com/egonina/pycasp/tree/master/examples/diarizer) (Agglomerative clustering of GMMs). See documentation [here](https://github.com/egonina/pycasp/wiki/Speaker-Diarization-Example).
 3. [Music Recommendation](https://github.com/egonina/pycasp/tree/master/examples/music_recommendation) (Based on UBM adaptation)
 4. [Video event detection using MapReduce](https://github.com/egonina/pycasp/tree/master/mapreduce). This is an example using MapReduce (Hadoop via [mrjob](http://pythonhosted.org/mrjob/)), see documentation [here.](https://github.com/egonina/pycasp/wiki/Running-MapReduce-Jobs).
 
