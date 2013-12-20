@@ -8,9 +8,9 @@ The example of video event detection shows how we can use MapReduce (using [mrjo
 ## Running MapReduce with PyCASP
 See the [video event detection app example](https://github.com/egonina/pycasp/tree/master/mapreduce):
 
-1. We create a `mapper()` function, in our case it takes a video file name and calls the diarizer code on the file (using the `cluster.py` code for [speaker diarization](https://github.com/egonina/pycasp/tree/master/examples/diarizer)). See the [code here](https://github.com/egonina/pycasp/blob/master/mapreduce/cluster_map.py). 
+1. First, we create a `mapper()` function, in our case it takes a video file name and calls the diarizer code on the file (using the `cluster.py` code for [speaker diarization](https://github.com/egonina/pycasp/tree/master/examples/diarizer)). See the [code here](https://github.com/egonina/pycasp/blob/master/mapreduce/cluster_map.py). 
 
-2. We create a `main()` function to setup the mrjob parameters and call the mapper function. See [code example](https://github.com/egonina/pycasp/blob/master/mapreduce/cluster_main.py).
+2. Then we create a `main()` function to setup the mrjob parameters and call the mapper function. See [code example](https://github.com/egonina/pycasp/blob/master/mapreduce/cluster_main.py).
 
 That's it! Once the environment is setup, you should be able to run the main function on the cluster. Each node will the execute the `mapper()` function, in our case the `diarize()` function in cluster.py.
 
