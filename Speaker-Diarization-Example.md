@@ -49,9 +49,9 @@ _Reqiured parameters_
 
 _Optional parameters_
 
-* em_iterations: number of EM iteration for trainig (3 by default)
+* em_iterations: number of EM iteration for training (3 by default)
 * spnsp_file: Speech/nonspeech file
 * KL_ntop: number of GMM pairs to evaluate BIC on (0 to deactivate KL-divergency)
 * num_seg_iters_init: number of majority vote segmentation iterations for the initial phase (2 by default)
-* num_seg_iters: number of majority vote segmetnation iterations for the main clustering loop (3 by default)
+* num_seg_iters: number of majority vote segmentation iterations for the main clustering loop (3 by default)
 * seg_length: segment length for majority vote (250 by default)
