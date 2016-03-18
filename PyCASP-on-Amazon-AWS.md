@@ -98,20 +98,9 @@ cat > ~/.aksetup-defaults.py <<EOF
 CUDADRV_LIBNAME = [ 'cuda', 'cublas' ]
 EOF
 ```
-* fix `AttributeError: 'unicode' object has no attribute 'fdecl'`
+* install PyCASP (but don't run tests yet)
 
 ```bash
-mkdir /tmp/asp
-cd /tmp/asp
-unzip /usr/local/lib/python2.7/dist-packages/asp-0.1.2.4-py2.7.egg
-# https://tyro2tiger.wordpress.com/2014/10/07/sid-pycasp-installation/
-vim asp/jit/asp_module.py
-  :%s/\(isinstance.*\)str/\1basestring/gc
-sudo zip -r /usr/local/lib/python2.7/dist-packages/asp-0.1.2.4-py2.7.egg .
-```
-* build PyCASP and run tests:
-
-```
 git clone https://github.com/egonina/pycasp.git
 cd pycasp
 vim setup.py
@@ -119,5 +108,21 @@ vim setup.py
   #distribute_setup.use_setuptools()
 sudo python setup.py install
 cp .asp_config.yml ~
+```
+* fix `AttributeError: 'unicode' object has no attribute 'fdecl'`
+
+```bash
+mkdir /tmp/asp
+pushd /tmp/asp
+unzip /usr/local/lib/python2.7/dist-packages/asp-0.1.2.4-py2.7.egg
+# https://tyro2tiger.wordpress.com/2014/10/07/sid-pycasp-installation/
+vim asp/jit/asp_module.py
+  :%s/\(isinstance.*\)str/\1basestring/gc
+sudo zip -r /usr/local/lib/python2.7/dist-packages/asp-0.1.2.4-py2.7.egg .
+popd
+```
+* run PyCASP's tests:
+
+```
 ./run_all_tests.sh
 ```
